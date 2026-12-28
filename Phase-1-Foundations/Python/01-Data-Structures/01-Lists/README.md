@@ -24,22 +24,22 @@ Lists are widely used in Python programming for storing, accessing, modifying an
 
 ## 3. Topics to Learn
 
-| No. | Topic                                      | Status      |
-| --- | ------------------------------------------ | ----------- |
-| 01  | Introduction to Lists                      | Not Started |
-| 02  | Creating and Initializing Lists            | Not Started |
-| 03  | Accessing Elements and Indexing            | Not Started |
-| 04  | Negative Indexing                          | Not Started |
-| 05  | List Slicing                               | Not Started |
-| 06  | Modifying List Elements                    | Not Started |
-| 07  | Adding Elements to Lists                   | Not Started |
-| 08  | Removing Elements from Lists               | Not Started |
-| 09  | Built-in List Methods                      | Not Started |
-| 10  | Iterating Through Lists                    | Not Started |
-| 11  | Nested Lists                               | Not Started |
-| 12  | List Comprehensions                        | Not Started |
-| 13  | Copying Lists                              | Not Started |
-| 14  | List Operations and Practical Applications | Not Started |
+| **No.** | **Topic**                                  |
+| ------- | ------------------------------------------ |
+| 01      | Introduction to Lists                      |
+| 02      | Creating and Initializing Lists            |
+| 03      | Accessing Elements and Indexing            |
+| 04      | Negative Indexing                          |
+| 05      | List Slicing                               |
+| 06      | Modifying List Elements                    |
+| 07      | Adding Elements to Lists                   |
+| 08      | Removing Elements from Lists               |
+| 09      | Built-in List Methods                      |
+| 10      | Iterating Through Lists                    |
+| 11      | Nested Lists                               |
+| 12      | List Comprehensions                        |
+| 13      | Copying Lists                              |
+| 14      | List Operations and Practical Applications |
 
 ## 4. Important Concepts
 
